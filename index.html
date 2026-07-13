@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pahadi Kala | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand" target="_blank" rel="noopener noreferrer">🏔️ Pahadi Kala</a>
+      <div class="nav-links">
+        <a href="index.html" target="_blank" rel="noopener noreferrer">Home</a>
+        <a href="events.html" target="_blank" rel="noopener noreferrer">Events</a>
+        <a href="about.html" target="_blank" rel="noopener noreferrer">About</a>
+        <a href="artists.html" target="_blank" rel="noopener noreferrer">Artists</a>
+        <a href="become-artist.html" target="_blank" rel="noopener noreferrer">Become an Artist</a>
+        <div class="dropdown">
+          <button class="btn btn-primary" id="loginMenuBtn">Login</button>
+          <div class="dropdown-menu" id="loginMenu">
+            <button data-action="become">Become an Artist</button>
+            <button data-action="artists">Browse Artists</button>
+            <button data-action="bookings">My Bookings</button>
+            <button data-action="login">Login / Register</button>
+            <button data-action="logout">Logout</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Celebrate every event with authentic Pahadi talent</h1>
+          <p>From wedding functions and temple rituals to festivals and cultural programs, discover artists who bring the true spirit of Uttarakhand to life.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="events.html" target="_blank" rel="noopener noreferrer">Explore Events</a>
+            <a class="btn btn-outline" href="artists.html" target="_blank" rel="noopener noreferrer" style="color:white;border-color:rgba(255,255,255,.4)">Book an Artist</a>
+          </div>
+          <p id="userLabel" style="margin-top:16px;font-weight:600;">Guest · Ready to explore</p>
+        </div>
+        <div class="card" style="padding:24px;">
+          <div class="pill">🌿 Event experiences</div>
+          <h3 style="margin-bottom:8px;">A complete platform for cultural celebrations</h3>
+          <p style="color:var(--muted);">Bring Chholiya dance, Jagar singing, bhajans, dhol performances and folk storytelling to your next event with ease.</p>
+            <!-- upload UI removed -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Featured event experiences</h2>
+          <p>Every event is designed to make your celebration warm, memorable and rooted in Uttarakhand tradition.</p>
+        </div>
+        <div class="grid-4">
+          <div class="card card-body">
+            <h3>Weddings</h3>
+            <p>Traditional performances for sangeet, baraat, reception and welcome ceremonies.</p>
+          </div>
+          <div class="card card-body">
+            <h3>Festivals</h3>
+            <p>Bring folk artists, dance groups and musical performers to local fairs and celebrations.</p>
+          </div>
+          <div class="card card-body">
+            <h3>Temple Events</h3>
+            <p>Book devotional singers and ceremonial performers for sacred gatherings.</p>
+          </div>
+          <div class="card card-body">
+            <h3>Hudaka</h3>
+            <p>Celebrate traditional Hudaka gatherings with energetic folk music, dance and cultural performances.</p>
+          </div>
+          <div class="card card-body">
+            <h3>Corporate Programs</h3>
+            <p>Create a memorable cultural experience for launches, school events and public programs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <h3 style="margin-bottom:6px;">Pahadi Kala</h3>
+      <p style="color:#9fc4bd;">A platform for discovering artists, booking events, and celebrating Uttarakhand culture.</p>
+    </div>
+  </footer>
+
+  <div class="toast-stack" id="toastStack"></div>
+  <script src="app.js"></script>
+</body>
+</html>

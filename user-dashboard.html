@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pahadi Kala | My Bookings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand" target="_blank" rel="noopener noreferrer">🏔️ Pahadi Kala</a>
+      <div class="nav-links">
+        <a href="index.html" target="_blank" rel="noopener noreferrer">Home</a>
+        <a href="artists.html" target="_blank" rel="noopener noreferrer">Artists</a>
+        <a href="become-artist.html" target="_blank" rel="noopener noreferrer">Become an Artist</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>My bookings</h1>
+        <p>Register or log in to view the status of every booking you made with our artists.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-3">
+        <div class="form-card">
+          <h3 style="margin-bottom:10px;">Create account</h3>
+          <form id="customerRegisterForm">
+            <div class="field"><label>Your name</label><input id="customerNameInput" required /></div>
+            <div class="field"><label>Email</label><input id="customerEmailInput" type="email" required /></div>
+            <div class="field"><label>Password</label><input id="customerPasswordInput" type="password" required /></div>
+            <button class="btn btn-secondary" style="width:100%;" type="submit">Create account</button>
+          </form>
+        </div>
+
+        <div class="form-card">
+          <h3 style="margin-bottom:10px;">Login</h3>
+          <form id="customerLoginForm">
+            <div class="field"><label>Email</label><input type="email" required /></div>
+            <div class="field"><label>Password</label><input type="password" required /></div>
+            <button class="btn btn-secondary" style="width:100%;" type="submit">Login</button>
+          </form>
+        </div>
+
+        <div class="form-card">
+          <h3 style="margin-bottom:10px;">Booking status</h3>
+          <button class="btn btn-outline" id="userDashboardLogoutBtn" type="button" style="margin-bottom:12px;">Logout</button>
+          <div class="dashboard" id="dashboardBox">
+            <h4>Login to view your bookings</h4>
+            <p style="color:rgba(255,255,255,.88);">Your booking requests will appear here once you log in.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast-stack" id="toastStack"></div>
+  <script src="app.js"></script>
+</body>
+</html>

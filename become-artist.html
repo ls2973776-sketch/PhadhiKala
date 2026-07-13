@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pahadi Kala | Become an Artist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand" target="_blank" rel="noopener noreferrer">🏔️ Pahadi Kala</a>
+      <div class="nav-links">
+        <a href="index.html" target="_blank" rel="noopener noreferrer">Home</a>
+        <a href="events.html" target="_blank" rel="noopener noreferrer">Events</a>
+        <a href="about.html" target="_blank" rel="noopener noreferrer">About</a>
+        <a href="artists.html" target="_blank" rel="noopener noreferrer">Artists</a>
+        <a href="become-artist.html" target="_blank" rel="noopener noreferrer">Become an Artist</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Become an artist</h1>
+        <p>Register your profile and start receiving booking requests for weddings, festivals and cultural programs.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-3">
+        <div class="form-card">
+          <div class="switch-row" id="formSwitch">
+            <button class="switch-btn active" data-form="register">Register</button>
+            <button class="switch-btn" data-form="login">Login</button>
+          </div>
+          <form id="registerForm">
+            <div class="field"><label>Full name</label><input id="nameInput" required /></div>
+            <div class="field"><label>Email</label><input id="emailInput" type="email" required /></div>
+            <div class="field"><label>Phone</label><input id="phoneInput" required /></div>
+            <div class="field"><label>Art form</label><select id="categoryInput"><option>Chholiya Dance</option><option>Jagar Singers</option><option>Dhol Damau</option><option>Pandav Nritya</option><option>Bhajan Mandali</option><option>Band Baja</option></select></div>
+            <div class="field"><label>Location</label><input id="locationInput" required /></div>
+            <div class="field"><label>Short bio</label><textarea id="bioInput" required></textarea></div>
+            <div class="field"><label>Profile photo</label><input id="photoInput" type="file" accept="image/*" /></div>
+            <div class="field" id="photoPreviewBox" style="display:none;">
+              <label>Preview</label>
+              <img id="photoPreview" alt="Profile preview" style="width:140px;height:140px;object-fit:cover;border-radius:50%;border:3px solid var(--primary);" />
+            </div>
+            <div class="field"><label>Password</label><input id="passwordInput" type="password" required /></div>
+            <button class="btn btn-secondary" style="width:100%;" type="submit">Register as Artist</button>
+          </form>
+          <form id="loginForm" style="display:none;">
+            <div class="field"><label>Email</label><input id="loginEmail" type="email" required /></div>
+            <div class="field"><label>Password</label><input id="loginPassword" type="password" required /></div>
+            <button class="btn btn-secondary" style="width:100%;" type="submit">Login</button>
+          </form>
+        </div>
+        <div class="form-card">
+          <h3 style="margin-bottom:10px;">Booking dashboard preview</h3>
+          <p style="color:var(--muted);">When you register, your requests will appear here so you can manage your bookings easily.</p>
+          <div style="margin-top:12px;">
+            <div class="dashboard-item">📌 New booking requests will appear here.</div>
+            <div class="dashboard-item">🎭 Your profile and status will be visible to customers.</div>
+          </div>
+        </div>
+        <div class="form-card">
+          <h3 style="margin-bottom:10px;">Artist dashboard</h3>
+          <button class="btn btn-outline" id="artistLogoutBtn" type="button" style="margin-bottom:12px;">Logout</button>
+          <div class="dashboard" id="dashboardBox">
+            <h4>Login to view your bookings</h4>
+            <p style="color:rgba(255,255,255,.88);">After registration or login, the dashboard will show booking requests.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <h3 style="margin-bottom:6px;">Pahadi Kala</h3>
+      <p style="color:#9fc4bd;">Register as an artist and start receiving event requests from customers.</p>
+    </div>
+  </footer>
+  <div class="toast-stack" id="toastStack"></div>
+  <script src="app.js"></script>
+</body>
+</html>

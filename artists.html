@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pahadi Kala | Artists</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand" target="_blank" rel="noopener noreferrer">🏔️ Pahadi Kala</a>
+      <div class="nav-links">
+        <a href="index.html" target="_blank" rel="noopener noreferrer">Home</a>
+        <a href="events.html" target="_blank" rel="noopener noreferrer">Events</a>
+        <a href="about.html" target="_blank" rel="noopener noreferrer">About</a>
+        <a href="artists.html" target="_blank" rel="noopener noreferrer">Artists</a>
+        <a href="become-artist.html" target="_blank" rel="noopener noreferrer">Become an Artist</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Browse featured artists</h1>
+        <p>Choose your favorite cultural performer and book them for your next event.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-4" id="artistGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="bookingModal">
+    <div class="modal-box">
+      <h3 style="margin-bottom:10px;">Book this artist</h3>
+      <p id="bookingModalText" style="color:var(--muted);margin-bottom:12px;">Fill in your details to send a booking request.</p>
+      <form id="bookingForm">
+        <div class="field"><label>Your name</label><input id="bookingName" required /></div>
+        <div class="field"><label>Email</label><input id="bookingEmail" type="email" required /></div>
+        <div class="field"><label>Phone number</label><input id="bookingPhone" type="tel" inputmode="tel" placeholder="e.g. 9876543210" required /></div>
+        <div class="field"><label>Event type</label><input id="bookingEvent" placeholder="Wedding / Festival / Ceremony" required /></div>
+        <div class="field"><label>Preferred date</label><input id="bookingDate" type="date" required /></div>
+        <button class="btn btn-secondary" style="width:100%;" type="submit">Send Booking Request</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast-stack" id="toastStack"></div>
+  <script src="app.js"></script>
+</body>
+</html>
